@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* Cosmopolitan portability shims for the Windows (cosmo) multicall build.
  *
  * waitid(): cosmo libc has only the raw sys_waitid stub, no portable
